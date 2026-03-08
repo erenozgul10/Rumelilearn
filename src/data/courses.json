@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "title": "Algoritma Analizi ve Tasarımı",
+    "description": "Karmaşıklık analizi, sıralama algoritmaları ve veri yapıları mantığı.",
+    "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&q=80",
+    "instructor": "Arda Güler",
+    "instructorImage": "https://ui-avatars.com/api/?name=Arda+Guler&background=0D8ABC&color=fff",
+    "category": "Yazılım",
+    "level": "Orta",
+    "price": 0,
+    "rating": 5.0,
+    "reviewCount": 1907,
+    "studentCount": 5000,
+    "duration": "14 Hafta",
+    "lessonCount": 45,
+    "curriculum": [
+      { "section": "Vize Öncesi", "lessons": ["Algoritma Nedir?", "Big O Notasyonu", "Diziler ve Bağlı Listeler", "Stack ve Queue", "Özyineleme (Recursion)"] },
+      { "section": "Vize Sonrası", "lessons": ["Sıralama Algoritmaları", "Arama Algoritmaları", "Ağaç (Tree) Yapıları", "Graf (Graph) Teorisi", "Hash Tabloları"] },
+      { "section": "Final Konuları", "lessons": ["Dinamik Programlama", "Greedy Yaklaşımı", "Karmaşıklık Sınıfları", "NP Problemleri", "Final Projesi"] }
+    ],
+    "reviews": [
+      { "user": "Ali K.", "rating": 5, "comment": "Hoca çok yetenekli, ders akıyor.", "date": "2024-01-05" },
+      { "user": "Mehmet T.", "rating": 5, "comment": "Algoritmayı sevdiren adam.", "date": "2024-01-02" },
+      { "user": "Ayşe S.", "rating": 5, "comment": "Vizeler zor ama finalde geçiliyor.", "date": "2023-12-28" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Veritabanı Yönetim Sistemleri",
+    "description": "SQL sorguları, normalizasyon ve ilişkisel veritabanı tasarımı.",
+    "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&q=80",
+    "instructor": "Fernando Muslera",
+    "instructorImage": "https://ui-avatars.com/api/?name=Fernando+Muslera&background=2ecc71&color=fff",
+    "category": "Yazılım",
+    "level": "Başlangıç",
+    "price": 350,
+    "rating": 4.9,
+    "reviewCount": 1200,
+    "studentCount": 3500,
+    "duration": "12 Hafta",
+    "lessonCount": 40,
+    "curriculum": [
+      { "section": "Giriş", "lessons": ["Veri Nedir?", "VTYS Kurulumu", "Tablo Oluşturma", "Veri Tipleri", "Primary Key Mantığı"] },
+      { "section": "SQL Sorguları", "lessons": ["SELECT Sorguları", "WHERE Koşulları", "JOIN İşlemleri", "GROUP BY ve HAVING", "Alt Sorgular"] },
+      { "section": "İleri Seviye", "lessons": ["Normalizasyon", "Stored Procedures", "Trigger Kullanımı", "Transaction Yönetimi", "NoSQL Giriş"] }
+    ],
+    "reviews": [
+      { "user": "Can B.", "rating": 5, "comment": "Hiçbir veriyi kaçırmıyor, kalede gibi güvenli.", "date": "2024-01-01" },
+      { "user": "Selin Y.", "rating": 5, "comment": "SQL'in kralı.", "date": "2023-12-30" },
+      { "user": "Burak D.", "rating": 4, "comment": "Laboratuvar dersleri çok eğlenceli.", "date": "2023-12-15" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Nesne Yönelimli Programlama (Java)",
+    "description": "Java dili ile OOP prensipleri, sınıflar ve miras alma mantığı.",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80",
+    "instructor": "Mauro Icardi",
+    "instructorImage": "https://ui-avatars.com/api/?name=Mauro+Icardi&background=f1c40f&color=000",
+    "category": "Yazılım",
+    "level": "Orta",
+    "price": 500,
+    "rating": 5.0,
+    "reviewCount": 999,
+    "studentCount": 4200,
+    "duration": "14 Hafta",
+    "lessonCount": 50,
+    "curriculum": [
+      { "section": "Java Temelleri", "lessons": ["JDK Kurulumu", "Değişkenler", "Döngüler", "Metotlar", "Diziler"] },
+      { "section": "OOP Mantığı", "lessons": ["Class ve Object", "Encapsulation", "Inheritance", "Polymorphism", "Abstraction"] },
+      { "section": "İleri Java", "lessons": ["Interface Kullanımı", "Exception Handling", "Collections Framework", "File I/O", "JDBC ile Veritabanı"] }
+    ],
+    "reviews": [
+      { "user": "Simge A.", "rating": 5, "comment": "Aşkın olayım Java.", "date": "2024-01-03" },
+      { "user": "Mert V.", "rating": 5, "comment": "Gol atar gibi kod yazıyor.", "date": "2023-12-20" },
+      { "user": "Ayşe T.", "rating": 5, "comment": "Finalden 100 aldım, teşekkürler hocam.", "date": "2023-12-10" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "İşletim Sistemleri",
+    "description": "Process yönetimi, thread yapısı, deadlock ve bellek yönetimi.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "instructor": "Fatih Terim",
+    "instructorImage": "https://ui-avatars.com/api/?name=Fatih+Terim&background=e74c3c&color=fff",
+    "category": "Sistem",
+    "level": "İleri",
+    "price": 450,
+    "rating": 4.9,
+    "reviewCount": 1905,
+    "studentCount": 6000,
+    "duration": "14 Hafta",
+    "lessonCount": 42,
+    "curriculum": [
+      { "section": "Sisteme Giriş", "lessons": ["İşletim Sistemi Nedir?", "Process Kavramı", "Thread Yapısı", "CPU Scheduling", "Context Switch"] },
+      { "section": "Senkronizasyon", "lessons": ["Semaphore", "Mutex", "Deadlock Nedir?", "Deadlock Önleme", "Banker Algoritması"] },
+      { "section": "Bellek Yönetimi", "lessons": ["RAM Yönetimi", "Virtual Memory", "Paging", "File Systems", "Disk Scheduling"] }
+    ],
+    "reviews": [
+      { "user": "Hakan Ş.", "rating": 5, "comment": "İmparator sistemi yönetmeyi öğretti.", "date": "2024-01-04" },
+      { "user": "Seda Y.", "rating": 5, "comment": "Linux komutlarında biraz zorlandık ama değdi.", "date": "2023-12-25" },
+      { "user": "Kemal R.", "rating": 4, "comment": "Dersler çok motive edici.", "date": "2023-12-18" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Web Teknolojileri",
+    "description": "HTML, CSS, JavaScript ve React ile modern web geliştirme.",
+    "image": "https://images.unsplash.com/photo-1621839673705-6617adf9e890?w=800&q=80",
+    "instructor": "Kerem Aktürkoğlu",
+    "instructorImage": "https://ui-avatars.com/api/?name=Kerem+Akturkoglu&background=9b59b6&color=fff",
+    "category": "Yazılım",
+    "level": "Orta",
+    "price": 250,
+    "rating": 4.8,
+    "reviewCount": 850,
+    "studentCount": 2500,
+    "duration": "12 Hafta",
+    "lessonCount": 36,
+    "curriculum": [
+      { "section": "Frontend Giriş", "lessons": ["HTML5 Etiketleri", "CSS3 Özellikleri", "Flexbox & Grid", "Responsive Tasarım", "Bootstrap"] },
+      { "section": "JavaScript", "lessons": ["JS Değişkenler", "DOM Manipülasyonu", "Event Listeners", "ES6+ Özellikleri", "Fetch API"] },
+      { "section": "React JS", "lessons": ["React Kurulum", "Component Yapısı", "Hooks (useState)", "React Router", "Proje Dağıtımı"] }
+    ],
+    "reviews": [
+      { "user": "Deniz A.", "rating": 5, "comment": "Harry Potter gibi sihirli kodlar.", "date": "2024-01-02" },
+      { "user": "Cem K.", "rating": 4, "comment": "Çok hızlı anlatıyor ama anlıyoruz.", "date": "2023-12-29" },
+      { "user": "Lale M.", "rating": 5, "comment": "CSS dersleri çok keyifli.", "date": "2023-12-12" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Mikroişlemciler",
+    "description": "Assembly dili, mikrodenetleyici mimarisi ve gömülü sistemler.",
+    "image": "https://images.unsplash.com/photo-1629752187687-3d3c7ea3a21b?w=800&q=80",
+    "instructor": "Ferdi Kadıoğlu",
+    "instructorImage": "https://ui-avatars.com/api/?name=Ferdi+Kadioglu&background=34495e&color=fff",
+    "category": "Donanım",
+    "level": "İleri",
+    "price": 350,
+    "rating": 4.8,
+    "reviewCount": 600,
+    "studentCount": 1500,
+    "duration": "14 Hafta",
+    "lessonCount": 42,
+    "curriculum": [
+      { "section": "Mimari", "lessons": ["CPU Yapısı", "Registerlar", "Bus Sistemi", "Bellek Haritası", "Kesmeler (Interrupts)"] },
+      { "section": "Assembly", "lessons": ["MOV Komutları", "Aritmetik İşlemler", "Döngüler", "Alt Yordamlar", "Stack Kullanımı"] },
+      { "section": "Arduino/PIC", "lessons": ["Port Kontrolü", "Sensör Okuma", "PWM Sinyalleri", "LCD Ekran", "Motor Kontrolü"] }
+    ],
+    "reviews": [
+      { "user": "Ozan T.", "rating": 5, "comment": "Çok enerjik bir hoca, hiç yorulmuyor.", "date": "2024-01-01" },
+      { "user": "Buse K.", "rating": 5, "comment": "Assembly zor ama Ferdi hoca ile kolay.", "date": "2023-12-30" },
+      { "user": "Emre S.", "rating": 4, "comment": "Donanım dersi sevdirdi.", "date": "2023-12-22" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Yapay Zeka ve Makine Öğrenmesi",
+    "description": "Python ile veri analizi, model eğitimi ve derin öğrenme.",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80",
+    "instructor": "Barış Alper Yılmaz",
+    "instructorImage": "https://ui-avatars.com/api/?name=Baris+Alper&background=e67e22&color=fff",
+    "category": "Seçmeli",
+    "level": "İleri",
+    "price": 400,
+    "rating": 4.9,
+    "reviewCount": 450,
+    "studentCount": 1200,
+    "duration": "14 Hafta",
+    "lessonCount": 45,
+    "curriculum": [
+      { "section": "Python & Veri", "lessons": ["Numpy", "Pandas", "Matplotlib", "Veri Görselleştirme", "Veri Ön İşleme"] },
+      { "section": "Makine Öğrenmesi", "lessons": ["Regresyon", "Sınıflandırma", "Clustering", "Model Eğitimi", "Model Testi"] },
+      { "section": "Derin Öğrenme", "lessons": ["Yapay Sinir Ağları", "CNN", "RNN", "TensorFlow", "Keras"] }
+    ],
+    "reviews": [
+      { "user": "Selin B.", "rating": 5, "comment": "Geleceğin teknolojisi, harika ders.", "date": "2024-01-03" },
+      { "user": "Kaan Y.", "rating": 4, "comment": "Projeler çok geliştirici.", "date": "2023-12-28" },
+      { "user": "Ece R.", "rating": 5, "comment": "Yapay zeka bu hocadan sorulur.", "date": "2023-12-15" }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Bilgisayar Ağları",
+    "description": "TCP/IP protokolleri, OSI katmanları ve ağ güvenliği.",
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&q=80",
+    "instructor": "Hakan Çalhanoğlu",
+    "instructorImage": "https://ui-avatars.com/api/?name=Hakan+Calhanoglu&background=1abc9c&color=fff",
+    "category": "Sistem",
+    "level": "Orta",
+    "price": 320,
+    "rating": 4.7,
+    "reviewCount": 700,
+    "studentCount": 2000,
+    "duration": "12 Hafta",
+    "lessonCount": 35,
+    "curriculum": [
+      { "section": "Ağ Temelleri", "lessons": ["OSI Modeli", "TCP/IP", "LAN/WAN", "IP Adresleme", "Subnetting"] },
+      { "section": "Protokoller", "lessons": ["HTTP/HTTPS", "DNS", "DHCP", "FTP", "SMTP"] },
+      { "section": "Ağ Güvenliği", "lessons": ["Firewall", "VPN", "Wireshark ile Analiz", "Kriptografi", "Saldırı Türleri"] }
+    ],
+    "reviews": [
+      { "user": "Volkan D.", "rating": 5, "comment": "Ağ bağlantıları kaptanda.", "date": "2023-12-29" },
+      { "user": "Pelin A.", "rating": 5, "comment": "Packet Tracer ödevleri çok faydalı.", "date": "2023-12-20" },
+      { "user": "Murat K.", "rating": 4, "comment": "Uzaktan bağlantı ustası.", "date": "2023-12-10" }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Siber Güvenlik",
+    "description": "Etik hackerlık, sızma testleri ve güvenlik duvarları.",
+    "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&q=80",
+    "instructor": "Merih Demiral",
+    "instructorImage": "https://ui-avatars.com/api/?name=Merih+Demiral&background=c0392b&color=fff",
+    "category": "Sistem",
+    "level": "İleri",
+    "price": 380,
+    "rating": 4.8,
+    "reviewCount": 550,
+    "studentCount": 1800,
+    "duration": "12 Hafta",
+    "lessonCount": 30,
+    "curriculum": [
+      { "section": "Temeller", "lessons": ["Siber Tehditler", "Kali Linux Kurulumu", "Terminal Kullanımı", "Bilgi Toplama", "Sosyal Mühendislik"] },
+      { "section": "Saldırı Teknikleri", "lessons": ["SQL Injection", "XSS", "Brute Force", "DDoS", "Malware Analizi"] },
+      { "section": "Savunma", "lessons": ["Log Analizi", "Güvenlik Duvarları", "IDS/IPS", "Kriptografi", "Güvenli Kodlama"] }
+    ],
+    "reviews": [
+      { "user": "Gökhan E.", "rating": 5, "comment": "Savunma bakanı gibi hoca.", "date": "2024-01-02" },
+      { "user": "Ayça S.", "rating": 4, "comment": "Lab ortamı çok iyi.", "date": "2023-12-25" },
+      { "user": "Barış T.", "rating": 5, "comment": "Güvenlik ondan sorulur.", "date": "2023-12-18" }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Mobil Uygulama Geliştirme",
+    "description": "Flutter ve Dart ile Android/iOS uygulama geliştirme.",
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80",
+    "instructor": "Semih Kılıçsoy",
+    "instructorImage": "https://ui-avatars.com/api/?name=Semih+Kilicsoy&background=3498db&color=fff",
+    "category": "Seçmeli",
+    "level": "Başlangıç",
+    "price": 0,
+    "rating": 4.7,
+    "reviewCount": 300,
+    "studentCount": 1000,
+    "duration": "10 Hafta",
+    "lessonCount": 25,
+    "curriculum": [
+      { "section": "Giriş", "lessons": ["Flutter Kurulumu", "Dart Dili Temelleri", "Widget Yapısı", "Stateless vs Stateful", "Layout Tasarımı"] },
+      { "section": "Geliştirme", "lessons": ["Navigasyon", "Listeler ve Gridler", "API Bağlantısı", "JSON Parsing", "State Management"] },
+      { "section": "Yayınlama", "lessons": ["Firebase Entegrasyonu", "Uygulama İkonu", "Play Store Yükleme", "App Store Yükleme", "Test Süreçleri"] }
+    ],
+    "reviews": [
+      { "user": "Serkan Y.", "rating": 5, "comment": "Genç yetenek, çok iyi anlatıyor.", "date": "2024-01-01" },
+      { "user": "Derya M.", "rating": 5, "comment": "Mobil kodlama çok zevkli.", "date": "2023-12-29" },
+      { "user": "Fatih A.", "rating": 4, "comment": "Kendi uygulamamı yaptım.", "date": "2023-12-15" }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Görüntü İşleme",
+    "description": "Matlab ve Python OpenCV ile dijital görüntü işleme teknikleri.",
+    "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
+    "instructor": "İrfan Can Kahveci",
+    "instructorImage": "https://ui-avatars.com/api/?name=Irfan+Can&background=95a5a6&color=fff",
+    "category": "Seçmeli",
+    "level": "İleri",
+    "price": 280,
+    "rating": 4.6,
+    "reviewCount": 250,
+    "studentCount": 800,
+    "duration": "12 Hafta",
+    "lessonCount": 30,
+    "curriculum": [
+      { "section": "Temeller", "lessons": ["Görüntü Matrisi", "Piksel İşlemleri", "Histogram", "Filtreleme", "Gürültü Temizleme"] },
+      { "section": "Teknikler", "lessons": ["Kenar Bulma", "Morfolojik İşlemler", "Segmentasyon", "Renk Uzayları", "Nesne Tanıma"] },
+      { "section": "Projeler", "lessons": ["Yüz Tanıma", "Plaka Okuma", "Hareket Algılama", "Video İşleme", "Final Projesi"] }
+    ],
+    "reviews": [
+      { "user": "Melis K.", "rating": 5, "comment": "Uzaklardan şut çeker gibi nokta atışı anlatım.", "date": "2024-01-02" },
+      { "user": "Onur B.", "rating": 4, "comment": "Matlab biraz zorladı.", "date": "2023-12-26" },
+      { "user": "Ezgi C.", "rating": 5, "comment": "Görüntü işleme çok havalı.", "date": "2023-12-12" }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Robotik ve Otomasyon",
+    "description": "Robot kinematiği, sensörler ve otonom sistemler.",
+    "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
+    "instructor": "Edin Dzeko",
+    "instructorImage": "https://ui-avatars.com/api/?name=Edin+Dzeko&background=2c3e50&color=fff",
+    "category": "Donanım",
+    "level": "Orta",
+    "price": 420,
+    "rating": 4.9,
+    "reviewCount": 400,
+    "studentCount": 1100,
+    "duration": "12 Hafta",
+    "lessonCount": 32,
+    "curriculum": [
+      { "section": "Giriş", "lessons": ["Robotik Nedir?", "Kinematik", "Dinamik", "Sensörler", "Eyleyiciler"] },
+      { "section": "Kontrol", "lessons": ["PID Kontrol", "Yörünge Planlama", "Engelden Kaçma", "SLAM", "Robot Kolu"] },
+      { "section": "Uygulama", "lessons": ["ROS (Robot OS)", "Simülasyon", "Otonom Araçlar", "Endüstriyel Robotlar", "Proje Sunumu"] }
+    ],
+    "reviews": [
+      { "user": "Hakan S.", "rating": 5, "comment": "Tecrübe konuşuyor.", "date": "2024-01-04" },
+      { "user": "Nazlı G.", "rating": 5, "comment": "Laboratuvarda robot yaptık.", "date": "2023-12-30" },
+      { "user": "Umut P.", "rating": 4, "comment": "Boşnakça bekliyordum Türkçe anlattı :)", "date": "2023-12-20" }
+    ]
+  }
+]
